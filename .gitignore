@@ -1,0 +1,36 @@
+# Maven target folder
+target/
+
+# Maven wrapper
+.mvn/
+mvnw
+mvnw.cmd
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# Mac files
+.DS_Store
+
+# Log files
+*.log
+
+# Compiled class files
+*.class
+
+# Temporary files
+*.tmp
+*.swp
+
+# Application local config
+application-local.properties
+
